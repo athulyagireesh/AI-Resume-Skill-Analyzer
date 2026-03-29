@@ -1,9 +1,4 @@
 from django.shortcuts import render
-
-# def home(request):
-#     return render(request, 'home.html')
-
-
 import PyPDF2
 
 def home(request):
@@ -23,3 +18,5 @@ def home(request):
             })
 
     return render(request, 'home.html')
+
+

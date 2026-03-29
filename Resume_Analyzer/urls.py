@@ -16,9 +16,9 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from app import views   # 👈 import views directly
+from app.views import home
 
 urlpatterns = [
-    path('', views.home),   # 👈 direct call
     path('admin/', admin.site.urls),
+    path('', home),
 ]
